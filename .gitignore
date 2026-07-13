@@ -1,0 +1,32 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# Dagster
+.dagster_home/
+tmp*/
+
+# Scrapy
+.scrapy/
+
+# Per-run JSON logs
+logs/
+
+# IDE / OS
+.idea/
+.vscode/
+Thumbs.db
+.DS_Store
+
+# Local planning docs (not part of the deliverable)
+asset/
+*.log
+.tmp*
+.claude
